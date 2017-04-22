@@ -6,3 +6,4 @@ This criminal enterprise run under multiples names has being engaging in corpora
 The primary shell company is calling it self Elite Signs and it is owned by a convicted felon who was engage on a crime in the past and now a day has actively conspire to convince sales people to still customer data base from their sign shops.
  
 
+signshop colorado, sings, colorado springs co signs, sign company colorado springs.
